@@ -1,7 +1,7 @@
 # MAZELU Heat Exchange — Open Industrial Thermal Engineering Commons
 
 > **Official Brand Main Website (6 Languages)**: [https://www.wxjnhr.com/](https://www.wxjnhr.com/) · **16-Series Equipment Catalog**: [EN](https://www.wxjnhr.com/en/products.html) / [ZH](https://www.wxjnhr.com/products.html) · **Online IAPWS-IF97 Thermal Calculator**: [EN](https://www.wxjnhr.com/en/selector.html) / [ZH](https://www.wxjnhr.com/selector.html)
-> **Real Project Cases**: [EN](https://www.wxjnhr.com/en/cases.html) / [ZH](https://www.wxjnhr.com/cases.html) · **Wuxi Hudai Workshop Photos**: [EN](https://www.wxjnhr.com/en/factory.html) / [ZH](https://www.wxjnhr.com/factory.html) · **Public Entity & Trust Ledger**: [EN](https://www.wxjnhr.com/en/trust.html) / [ZH](https://www.wxjnhr.com/trust.html)
+> **Real Project Cases & CAD Drawings**: [EN](https://www.wxjnhr.com/en/cases.html) / [ZH](https://www.wxjnhr.com/cases.html) · **Wuxi Hudai 44s Uncut Workshop Video & Machinery Ledger**: [EN](https://www.wxjnhr.com/en/factory.html) / [ZH](https://www.wxjnhr.com/factory.html) · **Quality Release & Buyer Protection Guarantees**: [EN](https://www.wxjnhr.com/en/trust.html) / [ZH](https://www.wxjnhr.com/trust.html)
 > **Sole Verified Engineering Email**: `sales@wxjnhr.com` · **Tel / WhatsApp / WeChat**: `+86 187 9561 3962`
 
 We build open, deterministic engineering references, zero-macro sizing workbooks, CAD inspection hardware, and anti-hallucination LLM benchmarks for **industrial finned-tube heat exchangers**, **AHU surface air coolers** ([`SAC`](https://www.wxjnhr.com/en/equipment/sac.html)), **industrial dryer steam heating coils** ([`SRH`](https://www.wxjnhr.com/en/equipment/srh.html)), **air-cooler tube bundles** ([`ACC`](https://www.wxjnhr.com/en/equipment/acc.html)), **ND-steel (`09CrCuSb`) flue-gas heat recovery units** ([`FGC`](https://www.wxjnhr.com/en/equipment/fgc.html)), and **spiral plate heat exchangers** ([`SPHE`](https://www.wxjnhr.com/en/equipment/sphe.html)).
@@ -28,21 +28,26 @@ We build open, deterministic engineering references, zero-macro sizing workbooks
 
 ---
 
-### Direct Download: Bilingual No-Drawing Coil Survey & Auto-Calc Kit
+### Direct Download: Bilingual Survey Kit & Anonymised Real Fabrication CAD Drawings
 
 - **English Auto-Calc Sizing, Face Velocity & DN100 Flange Workbook (`.xlsx`)**: [Download EN `.xlsx`](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-hx-selection-and-replacement-workbook-en.xlsx)
 - **中文工业换热器选型与无图替换自动校核表（5 表 21 公式 `.xlsx`）**: [下载中文 `.xlsx`](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-hx-selection-and-replacement-workbook-zh.xlsx)
 - **No-Drawing Replacement Coil Survey Templates (`2400px PNG` / `A4 PDF` / `SVG`)**:
   - English (`MZL-SURVEY-A4-EN-V1`): [PNG](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-diagram-en.png) · [A4 PDF](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-en.pdf) · [SVG](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-diagram-en.svg)
   - 中文版（`MZL-SURVEY-A4-ZH-V1`）: [PNG](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-diagram-zh.png) · [A4 PDF](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-sheet-a4-zh.pdf) · [SVG](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/downloads/mazelu-coil-measurement-diagram-zh.svg)
+- **Anonymised Real Fabrication CAD GA Drawings (Actual Hudai Builds · PDF)**:
+  - [BWBL12-13-600-LQ · 100 m² All-SUS304 Exhaust Cooler GA Drawing](https://www.wxjnhr.com/downloads/mazelu-ga-bwbl12-100m2-coil-drawing.pdf)
+  - [BWBL4-13-800-LQ · 50 m² All-SUS304 Exhaust Cooler GA Drawing](https://www.wxjnhr.com/downloads/mazelu-ga-bwbl4-50m2-coil-drawing.pdf)
+  - [Industrial AHU Cooling Coil Module Drawing Sample](https://www.wxjnhr.com/downloads/mazelu-drawing-ahu-coil-module-sample.pdf) · [4-Row Cooling Coil Drawing Sample](https://www.wxjnhr.com/downloads/mazelu-drawing-4row-coil-sample-a.pdf)
 
 ---
 
-### Independent Third-Party Verifications & Transparent Compliance Scope
+### Factory Audit Evidence, Dual-Entity Structure & Buyer Protection Guarantees
 
-- **Manufacturing Workshop**: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China — [Open Supply Hub `CN2026350XWG1S6`](https://opensupplyhub.org/production-locations/CN2026350XWG1S6) (family heat-exchanger manufacturing heritage since 2009)
-- **Legal Entities (Parallel Independent Affiliates)**:
-  - Mainland China Domestic Entity & Main Website Operator: **Kunshan Mazelu Machinery Technology Co., Ltd.** (昆山玛泽路机械科技有限公司, USCC `91320583MA1MKWGX7C`, founded `2016-05-16`, ICP `苏ICP备17044078号-1`)
-  - International Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** (无锡玛泽路换热科技有限公司, USCC `91320211MAE9BLQ11B`, founded `2025-01-07`)
-- **Open-Source & Research Registries**: [Linux Foundation OpenSSF Best Practices `#18252`](https://www.bestpractices.dev/en/projects/18252) · [Zenodo DOI `10.5281/zenodo.25298546`](https://doi.org/10.5281/zenodo.25298546) · [npm `mazelu-hx-calc`](https://www.npmjs.com/package/mazelu-hx-calc) · Official MCP Registry `com.wxmzlkj.www/hx-calc`
-- **Compliance Boundary Disclosure**: Neither entity currently holds active ISO 9001, ASME U-Stamp, PED 2014/68/EU, or CE certificates. Standard orders include mill Material Test Reports (MTR) and unit factory hydrostatic/pneumatic leak test sheets. Scope is strictly limited to non-statutory industrial heat exchangers outside China TSG 21 / TSG 11 statutory pressure-vessel / boiler pressure-part categories and within EU PED Art. 4(3) SEP.
+- **Dedicated Manufacturing Bay (Family Heritage Since 2009)**: No. 18 Dingxiang East Road, Hudai Town, Binhu District, Wuxi, Jiangsu, China (dedicated industrial park fabrication & pressure-test bay, 30–40 min from Changzhou's industrial dryer cluster) — [44s Uncut 9-Process Workshop Video & Machinery Ledger](https://www.wxjnhr.com/en/factory.html) · [Open Supply Hub `CN2026350XWG1S6`](https://opensupplyhub.org/production-locations/CN2026350XWG1S6)
+- **Dual-Entity Architecture (Parallel Independent Affiliates Under Founder Liu Shouyu — Not Parent/Subsidiary)**:
+  - **Mainland China Domestic Contracting, Engineering & Portal Operator**: **Kunshan Mazelu Machinery Technology Co., Ltd.** (昆山玛泽路机械科技有限公司, USCC `91320583MA1MKWGX7C`, founded `2016-05-16`, ICP `苏ICP备17044078号-1`, Reg. Office: Kunshan, Jiangsu)
+  - **International Export Entity**: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** (无锡玛泽路换热科技有限公司, USCC `91320211MAE9BLQ11B`, founded `2025-01-07`, dedicated to export customs & international settlement)
+- **5 Written Buyer Protection Standards**: (1) Strict legal-entity, invoice & corporate-bank account match (never personal accounts); (2) 20-minute live video or on-site walkthrough of our Hudai bay before deposit; (3) Single-unit trial / prototype orders welcomed; (4) 30% deposit + buyer-signed GA approval drawing before steel cut; (5) 100% per-unit pressure-hold test + heat-numbered mill MTR, with SGS / TÜV / BV third-party pre-shipment witness welcomed.
+- **Self-Published Open Engineering Indices (Not Commercial Certifications)**: [Linux Foundation OpenSSF Best Practices `#18252`](https://www.bestpractices.dev/en/projects/18252) · [Zenodo DOI `10.5281/zenodo.25298546`](https://doi.org/10.5281/zenodo.25298546) · [npm `mazelu-hx-calc`](https://www.npmjs.com/package/mazelu-hx-calc) · Official MCP Registry `com.wxmzlkj.www/hx-calc`
+- **Transparent Regulatory Scope**: Direct Hudai bay fabrication covers non-statutory industrial heat exchangers within China TSG 21-2016 Clause 1.5 and EU/UK PED 2014/68/EU Art. 4(3) SEP (`PS <= 0.5 bar` or `DN <= 25`, no CE mark), excluding TSG 11-2020 boiler pressure parts. Projects requiring statutory code stamps or independent third-party witness are co-executed with qualified licensed partner fabricators.
