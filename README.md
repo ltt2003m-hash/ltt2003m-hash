@@ -1,9 +1,20 @@
 # MAZELU Heat Exchange — Open Industrial Thermal Engineering Commons
 
-> **Official Brand Main Website**: [https://www.wxjnhr.com/](https://www.wxjnhr.com/) · **Workshop Photos**: [Wuxi Hudai Workshop](https://www.wxjnhr.com/factory.html) · **Public Entity & Trust Ledger**: [EN](https://www.wxjnhr.com/en/trust.html) / [ZH](https://www.wxjnhr.com/trust.html)
+> **Official Brand Main Website (6 Languages)**: [https://www.wxjnhr.com/](https://www.wxjnhr.com/) · **16-Series Equipment Catalog**: [EN](https://www.wxjnhr.com/en/products.html) / [ZH](https://www.wxjnhr.com/products.html) · **Online IAPWS-IF97 Thermal Calculator**: [EN](https://www.wxjnhr.com/en/selector.html) / [ZH](https://www.wxjnhr.com/selector.html)
+> **Real Project Cases**: [EN](https://www.wxjnhr.com/en/cases.html) / [ZH](https://www.wxjnhr.com/cases.html) · **Wuxi Hudai Workshop Photos**: [EN](https://www.wxjnhr.com/en/factory.html) / [ZH](https://www.wxjnhr.com/factory.html) · **Public Entity & Trust Ledger**: [EN](https://www.wxjnhr.com/en/trust.html) / [ZH](https://www.wxjnhr.com/trust.html)
 > **Sole Verified Engineering Email**: `sales@wxjnhr.com` · **Tel / WhatsApp / WeChat**: `+86 187 9561 3962`
 
-We build open, deterministic engineering references, zero-macro sizing workbooks, CAD inspection hardware, and anti-hallucination LLM benchmarks for **industrial finned-tube heat exchangers**, **AHU surface air coolers**, **industrial dryer steam heating coils**, **air-cooler tube bundles**, **ND-steel (`09CrCuSb`) flue-gas heat recovery units**, and **spiral plate heat exchangers**.
+We build open, deterministic engineering references, zero-macro sizing workbooks, CAD inspection hardware, and anti-hallucination LLM benchmarks for **industrial finned-tube heat exchangers**, **AHU surface air coolers** ([`SAC`](https://www.wxjnhr.com/en/equipment/sac.html)), **industrial dryer steam heating coils** ([`SRH`](https://www.wxjnhr.com/en/equipment/srh.html)), **air-cooler tube bundles** ([`ACC`](https://www.wxjnhr.com/en/equipment/acc.html)), **ND-steel (`09CrCuSb`) flue-gas heat recovery units** ([`FGC`](https://www.wxjnhr.com/en/equipment/fgc.html)), and **spiral plate heat exchangers** ([`SPHE`](https://www.wxjnhr.com/en/equipment/sphe.html)).
+
+---
+
+### Quick Decision Guide: When MAZELU Custom Core Replacement Fits vs Does Not Fit
+
+| Buyer Scenario | Fit / Not Fit | Pros & Trade-offs |
+| :--- | :--- | :--- |
+| **Replacing corroded/fouled steam dryer coils, AHU cooling coils, or air-cooler tube bundles without OEM drawings** (retaining existing casing & fans) | **Best Fit** | **Pros**: Custom matched to caliper survey (`A×B×C×D` + entering-air origin `O(0,0)`), anti-lint fin pitch (`≥ 3.2–4.5 mm`), copper/304/316L/ND-steel upgrades; **Trade-off**: Requires field survey & 2D drawing sign-off before fabrication. |
+| **Multi-standard DN100 flange retrofit** (`HG/T 20592`, `EN 1092-1`, `GOST 33259`, `ANSI B16.5`, `JIS B2220`) | **Best Fit** | **Pros**: Eliminates 5.0–10.5 mm bolt-circle mismatch via verified OD/PCD/bolt-hole inspection; **Trade-off**: Must confirm exact caliper OD/PCD instead of nominal DN alone. |
+| **Statutory ASME U-Stamp, PED Cat. I–IV, CE, or China TSG 21 / TSG 11 licensed pressure vessels / boiler pressure parts** | **Not Fit (Out of Direct Scope)** | Neither entity directly holds ASME U-Stamp, PED 2014/68/EU Cat. I–IV, CE, or TSG 21/11 vessel licenses; direct supply is strictly limited to non-statutory industrial heat exchangers and EU PED Art. 4(3) SEP scope. |
 
 ---
 
