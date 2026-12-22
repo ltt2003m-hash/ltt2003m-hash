@@ -17,7 +17,7 @@ Open-source deterministic engineering tools, 2D/3D CAD blueprints, live-formula 
 | **No-drawing AHU, steam dryer, or air-cooler coil replacement (`MOQ 1`)** | **Best Fit** | Matched to `A×B×C×D + H/I/J/K` survey (`9.52/12.7/15.88 mm`, `6–8 FPI` anti-lint for dryers, `10–14 FPI` for AHU). *Note: Legacy laundry dryer and AHU casing tables are strictly **Independent Aftermarket / Non-OEM Field-Survey Dimensional References** — MAZELU Heat Exchange is an independent custom manufacturer, not an OEM-authorized supplier.* |
 | **Multi-standard DN25–DN300 flange retrofit** (`HG/T`, `EN`, `ANSI`, `JIS`, `GOST`) | **Best Fit** | Prevents `1.3–10.5 mm` bolt-circle mismatches (e.g., `GOST 33259-2015 Row 1` DN100 `OD = 215.0 mm` vs `EN 1092-1` `220.0 mm`; DN80 `ANSI` 4-bolt vs 8-bolt; DN150 `241.3 vs 240.0 mm` PCD). |
 | **Atmospheric (`< 0.1 MPa`) sulfur-bearing flue-gas air preheaters** | **Best Fit** | `09CrCuSb` ND steel HF-welded modules referencing public national standards `GB/T 41999`, `GB 150.2-2011`, `GB 3087`, `NB/T 47019`, `SH/T 3096`, and the `50% H2SO4 at 70°C` immersion evaluation context. |
-| **Statutory ASME U-Stamp, PED Cat. I–IV, CE, or statutory boiler parts** | **Out of Direct Scope** | Supplied as custom non-statutory equipment (EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking). Neither entity holds active ISO, ASME, PED, SGS, or TÜV certification; statutory code-stamped projects are co-executed with licensed partner fabricators. |
+| **Statutory ASME U-Stamp, PED Cat. I–IV, CE, or statutory boiler parts** | **Out of Direct Scope** | Supplied as custom non-statutory equipment (EU scope limited to PED 2014/68/EU Art. 4(3) SEP without CE marking); statutory code-stamped projects are co-executed with licensed partner fabricators. |
 
 ---
 
@@ -40,6 +40,18 @@ Open-source deterministic engineering tools, 2D/3D CAD blueprints, live-formula 
 | **[`industrial-heat-exchanger-flange-and-survey-kit`](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit)** | [Live DFM & Regional Guides](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/) · [Release `kit-2026-12-20`](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/releases/tag/kit-2026-12-20) | Bilingual Excel sizing workbooks, 2400px coil survey diagrams, ProDesk 7-rule DFM overseas RFQ builder, and regional guides (US/CA, EU/UK SEP, APAC 316L, Laundry, CIS GOST). |
 | **[`dn100-five-standard-flange-gauge`](https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge)** | [Open-Hardware CAD Gauge Portal](https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/) | Open-hardware laser-cut / 3D-printable (`OpenSCAD/DXF/SVG/STL`, CERN-OHL-P-2.0) DN100 five-standard physical go/no-go gauge. |
 | **[`ThermalEquip-Bench`](https://github.com/ltt2003m-hash/ThermalEquip-Bench)** | [Dataset Portal (`Schema.org Dataset`)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/) | 500-item deterministic anti-hallucination LLM benchmark covering flanges, thermal duty math, `09CrCuSb` metallurgy, and regulatory scope. |
+
+---
+
+## 2B. 中文工程与采购技术专贴 · 玛泽路换热（GitHub Discussions 实证索引）
+
+面向国内及双语工程选型的 **finned tube heat exchanger**、**表冷器**（`AHU replacement coil`）、**蒸汽盘管**、**工业空冷器**与常压（`< 0.1 MPa`）**ND 钢 `09CrCuSb` 烟气空气预热器**技术对照讨论（由 [昆山玛泽路机械科技有限公司](https://www.wxjnhr.com/) / [无锡玛泽路换热科技有限公司](https://www.wxjnhr.com/en/) 工程团队维护，共享基地：江苏无锡胡埭镇丁香东路 18 号 `CN2026350XWG1S6`）：
+
+1. **[#12 · 表冷器无图现场测绘防镜像工程规范](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/12)**：`O(0,0)` 迎风面基准、`LH/RH` 流向判定、18 项卡尺测绘维度与非承压替换边界
+2. **[#13 · 工业烘干机蒸汽盘管防绒毛堵塞选型指南](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/13)**：`6–8 FPI` 防堵间距、`9.52/12.7/15.88 mm` 管径壁厚选型、冷凝水防冻裂及水锤控制
+3. **[#14 · 工业空冷器利旧换管束校核要点](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/14)**：保留旧钢构/风机箱体下的 `C×D` 滑入净空、`GOST 33259-2015` (`OD=215.0 mm`) / `EN 1092-1` 法兰核对与裸芯物理净重审计
+4. **[#15 · ND 钢 `09CrCuSb` 常压烟气空气预热器工程边界](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/15)**：Verhoff-Banchero 硫酸露点、`GB/T 41999` / `GB 150.2-2011` / `NB/T 47019` / `SH/T 3096` 与 `TSG 11-2020` 监管界限（含英文对照）
+5. **Overseas Reference Discussions**: [#8 Wuxi Fabricator Audit Checklist](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/8) · [#9 North America/Australia AHU Coils](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/9) · [#10 EU/UK PED SEP Scope](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/10) · [#11 09CrCuSb & GOST 33259 (EN/RU)](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/discussions/11)
 
 ---
 
