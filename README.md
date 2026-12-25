@@ -21,7 +21,14 @@ Open-source deterministic engineering tools, 2D/3D CAD blueprints, live-formula 
 
 ---
 
-## 2. Open-Source Engineering Repositories & Live Web Tools (8 Repositories)
+## 2. Open-Source Engineering Repositories & Live Web Tools (10 Repositories)
+
+### Flagship Multi-Platform CAD Workbench & FreeCAD Plugin
+
+| Repository | Live Web Tool & Scope | Engineering Scope |
+| :--- | :--- | :--- |
+| **[`open-hx-studio`](https://github.com/ltt2003m-hash/open-hx-studio)** | [Live Bilingual Web CAD & Physics Workbench](https://ltt2003m-hash.github.io/open-hx-studio/) | Zero-dependency universal heat-exchanger workbench (`EN \| 中文`) for non-technical buyers & engineers: 5-preset 4-verdict-card workflow, 160-record 5-standard flange caliper matcher (DN65 8-bolt parity), Verhoff-Banchero + Kiang acid dew-point & corrosion audit, 6 m cut-list weight auditor, strict `AC1009` R12 DXF & 100% 2-manifold watertight bolted 3D STL export with Python↔JS ESM byte-exact parity. |
+| **[`freecad-mazelu-hx-workbench`](https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench)** | [FreeCAD Native Parametric Workbench](https://github.com/ltt2003m-hash/freecad-mazelu-hx-workbench) | FreeCAD add-on workbench for parametric finned-tube coils, multi-standard industrial flanges, and no-drawing replacement assembly modeling directly inside FreeCAD. |
 
 ### Four Specialized Web Calculators & Python CLI Repositories
 
